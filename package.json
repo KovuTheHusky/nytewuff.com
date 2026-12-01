@@ -5,8 +5,8 @@
     "@twemoji/api": "^17.0.3",
     "bootstrap": "^5.3.9",
     "clipboard": "^2.0.11",
-    "jquery": "^4.0.0",
-    "simple-icons": "^16.38.0"
+    "jquery": "^4.1.0",
+    "simple-icons": "^16.39.0"
   },
   "repository": {
     "type": "git",
